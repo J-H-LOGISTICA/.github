@@ -1,4 +1,4 @@
-# JH Logística
+# J H Logística
 
 Transportadora rodoviária em operação desde 2010, com matriz em
 Rio Claro/SP e filial em Minas Gerais.
